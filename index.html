@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kapil Parab | Data Engineer Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Kapil Parab, Data Engineer and M.S. Data Science student focused on data platforms, analytics, and applied AI."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg class="icon-sprite" aria-hidden="true" focusable="false">
+    <symbol id="icon-code" viewBox="0 0 24 24">
+      <path d="M8 7L3 12L8 17M16 7L21 12L16 17M14 3L10 21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path>
+    </symbol>
+    <symbol id="icon-database" viewBox="0 0 24 24">
+      <ellipse cx="12" cy="5.5" rx="7.5" ry="3.5" fill="none" stroke="currentColor" stroke-width="1.7"></ellipse>
+      <path d="M4.5 5.5V18.5C4.5 20.4 7.9 22 12 22C16.1 22 19.5 20.4 19.5 18.5V5.5" fill="none" stroke="currentColor" stroke-width="1.7"></path>
+      <path d="M4.5 12C4.5 13.9 7.9 15.5 12 15.5C16.1 15.5 19.5 13.9 19.5 12" fill="none" stroke="currentColor" stroke-width="1.7"></path>
+    </symbol>
+    <symbol id="icon-cloud" viewBox="0 0 24 24">
+      <path d="M8.2 18H17.2C19.9 18 22 15.9 22 13.2C22 10.5 19.9 8.4 17.2 8.4C16.8 5.4 14.3 3 11.2 3C7.8 3 5 5.8 5 9.2C2.8 9.5 1 11.4 1 13.7C1 16.1 2.9 18 5.3 18H8.2Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path>
+    </symbol>
+    <symbol id="icon-flow" viewBox="0 0 24 24">
+      <rect x="3" y="4" width="6" height="4" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"></rect>
+      <rect x="15" y="4" width="6" height="4" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"></rect>
+      <rect x="9" y="16" width="6" height="4" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"></rect>
+      <path d="M9 6H12V12M15 6H12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path>
+      <path d="M12 12V16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path>
+    </symbol>
+    <symbol id="icon-chart" viewBox="0 0 24 24">
+      <path d="M4 20H20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path>
+      <rect x="6" y="11" width="3" height="7" rx="0.7" fill="none" stroke="currentColor" stroke-width="1.7"></rect>
+      <rect x="11" y="8" width="3" height="10" rx="0.7" fill="none" stroke="currentColor" stroke-width="1.7"></rect>
+      <rect x="16" y="5" width="3" height="13" rx="0.7" fill="none" stroke="currentColor" stroke-width="1.7"></rect>
+    </symbol>
+    <symbol id="icon-cpu" viewBox="0 0 24 24">
+      <rect x="7" y="7" width="10" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"></rect>
+      <rect x="10" y="10" width="4" height="4" rx="0.8" fill="none" stroke="currentColor" stroke-width="1.7"></rect>
+      <path d="M12 3V7M12 17V21M3 12H7M17 12H21M6 6L7.8 7.8M16.2 16.2L18 18M18 6L16.2 7.8M7.8 16.2L6 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path>
+    </symbol>
+    <symbol id="icon-shield" viewBox="0 0 24 24">
+      <path d="M12 3L19 6V12.2C19 16.6 16.1 20.6 12 22C7.9 20.6 5 16.6 5 12.2V6L12 3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"></path>
+      <path d="M9.7 12.1L11.2 13.6L14.8 10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path>
+    </symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24">
+      <path d="M12 21C15.8 16.8 19 13.5 19 9.5C19 5.9 16.1 3 12.5 3C8.9 3 6 5.9 6 9.5C6 13.5 9.2 16.8 12 21Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path>
+      <circle cx="12.5" cy="9.4" r="2.2" fill="none" stroke="currentColor" stroke-width="1.7"></circle>
+    </symbol>
+    <symbol id="icon-phone" viewBox="0 0 24 24">
+      <path d="M6.9 3.9L9.3 3C9.9 2.8 10.5 3.1 10.7 3.7L11.9 7.2C12.1 7.7 11.9 8.3 11.4 8.7L9.9 9.9C10.9 12 12.4 13.5 14.5 14.5L15.7 13C16.1 12.5 16.8 12.3 17.4 12.5L20.7 13.7C21.3 13.9 21.6 14.5 21.4 15.1L20.5 17.5C20.2 18.3 19.4 18.8 18.5 18.7C10.7 17.9 5.9 13.2 5 5.9C4.9 5 5.4 4.2 6.2 3.9H6.9Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path>
+    </symbol>
+    <symbol id="icon-globe" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"></circle>
+      <path d="M12 3C12 3 9 7 9 12C9 17 12 21 12 21M12 3C12 3 15 7 15 12C15 17 12 21 12 21M3.5 9H20.5M3.5 15H20.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path>
+    </symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top">KP</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero container reveal">
+      <div class="hero-copy">
+        <p class="eyebrow">Data Engineer &amp; M.S. Data Science Candidate</p>
+        <h1>Kapil Parab</h1>
+        <p class="lead">
+          I build scalable data pipelines, analytics systems, and practical AI applications
+          that help teams make faster, more reliable decisions.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="mailto:kapilaparab@protonmail.com">Email me</a>
+          <a class="btn ghost" href="assets/KapilParab_Resume.pdf" download>Download resume</a>
+          <a class="btn linkedin" href="https://www.linkedin.com/in/kapilparab/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a class="btn github" href="https://github.com/kapilparab" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+        <div class="hero-contact" aria-label="Contact details">
+          <p class="contact-pill">
+            <span class="contact-pill-icon"><svg viewBox="0 0 24 24"><use href="#icon-pin"></use></svg></span>
+            <span>Tucson, Arizona</span>
+          </p>
+          <a class="contact-pill" href="tel:+15419449997">
+            <span class="contact-pill-icon"><svg viewBox="0 0 24 24"><use href="#icon-phone"></use></svg></span>
+            <span>+1 541-944-9997</span>
+          </a>
+        </div>
+      </div>
+
+      <aside id="education" class="hero-education" aria-label="Education and certifications">
+        <p class="eyebrow">Education</p>
+        <article class="edu-compact-item">
+          <h2>University of Arizona</h2>
+          <p>M.S. in Data Science</p>
+          <p>GPA: 3.7</p>
+          <p class="date">Aug 2024 – May 2026</p>
+        </article>
+        <article class="edu-compact-item">
+          <h2>University of Mumbai</h2>
+          <p>B.E. in Information Technology</p>
+          <p class="date">Jul 2018 – Jun 2021</p>
+        </article>
+        <div class="cert-strip">
+          <p class="cert-title">Certifications</p>
+          <ul class="cert-list">
+            <li>Microsoft Azure Data Fundamentals (DP-900) · Feb 2023</li>
+            <li>Microsoft Azure Fundamentals (AZ-900) · Sept 2021</li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+
+    <section id="about" class="section container reveal">
+      <div class="section-heading">
+        <p class="eyebrow">Profile</p>
+        <h2>About me</h2>
+      </div>
+      <p class="about-text">
+        I am a data engineer with industry experience in Azure, Databricks, Snowflake, and Power BI,
+        currently pursuing a Master of Science in Data Science at the University of Arizona. My work
+        spans designing reliable data systems, enabling real-time insights, and building AI-enabled
+        solutions — from full-stack deployed applications to LLM pipelines and VLM research — that
+        remain grounded in business value.
+      </p>
+    </section>
+
+    <section id="skills" class="section container reveal">
+      <div class="section-heading">
+        <p class="eyebrow">Toolbox</p>
+        <h2>Technical skills</h2>
+      </div>
+      <div class="skill-grid">
+        <article class="skill-card">
+          <h3>Languages</h3>
+          <ul class="chip-list">
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-code"></use></svg></span>Python</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-database"></use></svg></span>SQL</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-database"></use></svg></span>NoSQL</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-chart"></use></svg></span>R</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-code"></use></svg></span>JavaScript</li>
+          </ul>
+        </article>
+        <article class="skill-card">
+          <h3>Data Engineering</h3>
+          <ul class="chip-list">
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-flow"></use></svg></span>PySpark</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-flow"></use></svg></span>Databricks</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-database"></use></svg></span>Snowflake</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-flow"></use></svg></span>Azure Data Factory</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-database"></use></svg></span>Azure Data Lake Gen2</li>
+          </ul>
+        </article>
+        <article class="skill-card">
+          <h3>Cloud</h3>
+          <ul class="chip-list">
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-cloud"></use></svg></span>Azure Functions</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-cloud"></use></svg></span>Event Hubs</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-cloud"></use></svg></span>Service Bus</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-cloud"></use></svg></span>App Service</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-cloud"></use></svg></span>AWS S3</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-cloud"></use></svg></span>Bedrock</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-cloud"></use></svg></span>Lambda</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-shield"></use></svg></span>IAM</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-cloud"></use></svg></span>GCP Cloud Run</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-cloud"></use></svg></span>Firebase</li>
+          </ul>
+        </article>
+        <article class="skill-card">
+          <h3>Web &amp; Frameworks</h3>
+          <ul class="chip-list">
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-code"></use></svg></span>React</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-code"></use></svg></span>Vite</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-code"></use></svg></span>Node.js</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-flow"></use></svg></span>Socket.io</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-code"></use></svg></span>Flask</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-code"></use></svg></span>FastAPI</li>
+          </ul>
+        </article>
+        <article class="skill-card">
+          <h3>Databases</h3>
+          <ul class="chip-list">
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-database"></use></svg></span>Azure SQL Server</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-database"></use></svg></span>CosmosDB</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-database"></use></svg></span>AWS DynamoDB</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-database"></use></svg></span>Redis</li>
+          </ul>
+        </article>
+        <article class="skill-card">
+          <h3>Analytics &amp; BI</h3>
+          <ul class="chip-list">
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-chart"></use></svg></span>Power BI</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-chart"></use></svg></span>Power BI Embedded</li>
+          </ul>
+        </article>
+        <article class="skill-card">
+          <h3>ML &amp; NLP</h3>
+          <ul class="chip-list">
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-cpu"></use></svg></span>TensorFlow</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-cpu"></use></svg></span>PyTorch</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-cpu"></use></svg></span>Transformers</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-cpu"></use></svg></span>Scikit-learn</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-cpu"></use></svg></span>LLM Evaluation</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-cpu"></use></svg></span>Prompt Engineering</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-cpu"></use></svg></span>Computer Vision</li>
+          </ul>
+        </article>
+        <article class="skill-card">
+          <h3>Tools</h3>
+          <ul class="chip-list">
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-flow"></use></svg></span>Git</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-code"></use></svg></span>Linux</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-cloud"></use></svg></span>Docker</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-flow"></use></svg></span>Azure DevOps</li>
+            <li class="skill-chip"><span class="skill-icon"><svg viewBox="0 0 24 24"><use href="#icon-cpu"></use></svg></span>Slurm</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="section container reveal">
+      <div class="section-heading">
+        <p class="eyebrow">Work</p>
+        <h2>Professional experience</h2>
+      </div>
+      <div class="project-stack">
+        <article class="project-row">
+          <div class="project-head">
+            <h3>Engineer – Industrial IoT — LTIMindtree | Otis Elevator Co. (Contractor), Mumbai, India</h3>
+            <p class="date">Jun 2021 – Jul 2024</p>
+          </div>
+          <ul class="project-points">
+            <li>Independently designed and delivered a Medallion architecture on Azure Data Lake within 2 weeks of first exposure to Databricks, building PySpark and SQL ETL pipelines that processed gigabyte-scale elevator telemetry through Bronze, Silver, and Gold layers into analytics-ready Parquet datasets.</li>
+            <li>Integrated Medallion pipeline outputs with Snowflake and Power BI to deliver operational dashboards enabling mechanics to monitor elevator health and perform preemptive maintenance.</li>
+            <li>Designed and implemented APIs using Flask, pandas, and futures to execute multiple SQL queries in parallel, retrieving data from Snowflake and reducing load times of customer-facing applications by 20%.</li>
+            <li>Built Azure Data Factory pipelines to extract and transform MySQL data from Otis subsidiary databases across 10+ countries, loading cleaned and aggregated records into Snowflake to power a unified platform serving customer-facing applications globally.</li>
+            <li>Optimized Power BI performance by 20% through star schema modeling and DAX tuning while implementing Row-Level Security (RLS) to ensure regional data compliance for global stakeholders.</li>
+            <li>Implemented stateless functions using Python, deployed on Azure Function App, to process over 1,000 status update events per second from Azure Service Bus, ensuring real-time display of updates across internal and customer applications.</li>
+            <li>Integrated Power BI Embedded into customer-facing React applications using service principals and REST APIs, enabling secure, multi-tenant access to elevator telemetry visualizations without requiring external logins.</li>
+          </ul>
+        </article>
+
+        <article class="project-row">
+          <div class="project-head">
+            <h3>Research Project Intern — Tata Institute of Fundamental Research, Mumbai, India</h3>
+            <p class="date">Jan 2021 – Jun 2021</p>
+          </div>
+          <ul class="project-points">
+            <li>Extended an open-source Python-based annotation tool to support the labeling of Gujarati characters in images, enabling the creation of a specialized dataset for training object detection models.</li>
+            <li>Trained and fine-tuned a YOLO real-time object detection model to identify and extract Gujarati characters from images, achieving a 95% accuracy rate for character recognition.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section container reveal">
+      <div class="section-heading">
+        <p class="eyebrow">Builds</p>
+        <h2>Projects</h2>
+      </div>
+      <div class="project-stack">
+
+        <article class="project-row">
+          <div class="project-head">
+            <div class="project-title">
+              <h3>Flight Fuel Print</h3>
+              <a href="https://flightfuelprint.app" class="project-live" target="_blank" rel="noreferrer">
+                <svg viewBox="0 0 24 24"><use href="#icon-globe"></use></svg> Live
+              </a>
+            </div>
+            <p class="date">Apr 2026 – Present</p>
+          </div>
+          <ul class="project-points">
+            <li>Developed and deployed a full-stack flight fuel analytics platform (React/Vite/Firebase, FastAPI/Google Cloud Run) aggregating live spot fuel prices (EIA), carrier-specific cost data (BTS), and ADS-B flight telemetry to deliver market-rate and airline-adjusted fuel cost estimates per flight.</li>
+            <li>Built an end-to-end ADS-B data pipeline processing raw FlightRadar24 trajectory telemetry through OpenAP's physics-based models to produce per-coordinate fuel burn and emissions estimates (CO₂, H₂O, NOₓ) across full flight trajectories.</li>
+            <li>Implemented a TTL-based in-memory caching layer for flight search results, reducing redundant upstream API calls to zero within 5-minute windows and decoupling query latency from external API response times.</li>
+          </ul>
+          <ul class="project-tags" aria-label="Technologies used">
+            <li class="project-tag">React / Vite</li>
+            <li class="project-tag">FastAPI</li>
+            <li class="project-tag">Google Cloud Run</li>
+            <li class="project-tag">Firebase</li>
+            <li class="project-tag">ADS-B</li>
+          </ul>
+        </article>
+
+        <article class="project-row">
+          <div class="project-head">
+            <div class="project-title">
+              <h3>Group Turing</h3>
+              <a href="https://groupturing.onrender.com" class="project-live" target="_blank" rel="noreferrer">
+                <svg viewBox="0 0 24 24"><use href="#icon-globe"></use></svg> Live
+              </a>
+            </div>
+            <p class="date">Mar 2026 – Apr 2026</p>
+          </div>
+          <ul class="project-points">
+            <li>Engineered a real-time multiplayer application using Node.js and Socket.io, utilizing Redis to manage centralized game state and matchmaking across concurrent socket sessions.</li>
+            <li>Integrated multiple LLMs (Gemini 3.1 Flash, Amazon Nova 2 Lite, Mistral) via the Gemini API and AWS Bedrock to dynamically generate context-aware AI chat responses based on live player interactions.</li>
+            <li>Developed an LLM sanitization and latency pipeline using complex regex and custom timeout algorithms to strip out model hallucinations, enforce strict formatting rules, and accurately mimic human typing speeds.</li>
+          </ul>
+          <ul class="project-tags" aria-label="Technologies used">
+            <li class="project-tag">Node.js</li>
+            <li class="project-tag">Socket.io</li>
+            <li class="project-tag">Redis</li>
+            <li class="project-tag">AWS Bedrock</li>
+            <li class="project-tag">Gemini API</li>
+          </ul>
+        </article>
+
+        <article class="project-row">
+          <div class="project-head">
+            <h3>Geographic Boundary Prediction via Vision-Language Models</h3>
+            <p class="date">Jan 2026 – May 2026</p>
+          </div>
+          <p class="project-context">University of Arizona Research</p>
+          <ul class="project-points">
+            <li>Fine-tuned transformer-based vision-language models (SAM3, GeoPixel) for geographic region segmentation on a geospatial description parsing task, enabling automated boundary prediction of unnamed locations from text and image inputs on the University of Arizona HPC cluster.</li>
+            <li>Curated a focused evaluation subset of 100 samples from a 20,000+ image geospatial dataset (developed by Dr. Laparra and Dr. Bethard), enabling controlled benchmarking across multiple model architectures without sacrificing representativeness.</li>
+            <li>Evaluated the zero-shot geographic reasoning capabilities of frontier LLMs (Claude, Gemini) on 10 samples by designing structured prompts, producing baseline results to benchmark against fine-tuned segmentation models.</li>
+            <li>Implemented an IoU-based evaluation pipeline comparing model-predicted segmentation masks against ground truth regions, producing precision and recall metrics to inform model selection.</li>
+            <li>Diagnosed and resolved out-of-memory failures during large-scale VLM fine-tuning by iteratively submitting Slurm jobs, analyzing logs across multiple runs, and tuning memory and batch size configurations to restore training stability on the HPC.</li>
+          </ul>
+          <ul class="project-tags" aria-label="Technologies used">
+            <li class="project-tag">SAM3 / GeoPixel</li>
+            <li class="project-tag">Vision-Language Models</li>
+            <li class="project-tag">PyTorch</li>
+            <li class="project-tag">Slurm / HPC</li>
+            <li class="project-tag">IoU Evaluation</li>
+          </ul>
+        </article>
+
+        <article class="project-row">
+          <div class="project-head">
+            <h3>RAG-Based Institutional AI Agent</h3>
+            <p class="date">Aug 2025 – Dec 2025</p>
+          </div>
+          <ul class="project-points">
+            <li>Architected an end-to-end Retrieval Augmented Generation (RAG) pipeline leveraging AWS Bedrock and Meta Llama 3.3 (70B), serving prospective student inquiries at scale.</li>
+            <li>Orchestrated a serverless data pipeline that converted 60+ unstructured institutional documents into searchable vectors using Amazon's Titan V3 embedding, storing them in an AWS S3 vector store to retrieve the most contextually relevant information.</li>
+            <li>Engineered a grounding and guardrail framework within the agent's instruction set, mandating 100% reliance on the AWS S3 hosted knowledge base to eliminate model hallucinations and ensure factual integrity for admissions inquiries.</li>
+            <li>Developed a secure Flask/React middleware layer that handled real-time API calls to AWS Bedrock while executing a pre-processing moderation filter to block non-compliant queries before reaching the AI model.</li>
+            <li>Containerized the complete application using Docker, ensuring environment parity and streamlined deployment for final stakeholder demonstrations to university faculty.</li>
+          </ul>
+          <ul class="project-tags" aria-label="Technologies used">
+            <li class="project-tag">AWS Bedrock</li>
+            <li class="project-tag">Meta Llama 3.3</li>
+            <li class="project-tag">Flask / React</li>
+            <li class="project-tag">Docker</li>
+            <li class="project-tag">Amazon Titan</li>
+          </ul>
+        </article>
+
+        <article class="project-row">
+          <div class="project-head">
+            <h3>GoEmotions Sentiment Classification</h3>
+            <p class="date">Mar 2025 – May 2025</p>
+          </div>
+          <ul class="project-points">
+            <li>Built a multi-label emotion classification system on the GoEmotions dataset using Transformer-based models.</li>
+            <li>Addressed class imbalance with micro-F1 as the primary metric and extensive preprocessing of noisy tweet data.</li>
+            <li>Evaluated RoBERTa, DistilBERT, and BERT-base-uncased; best validation micro-F1 reached 0.834.</li>
+          </ul>
+          <ul class="project-tags" aria-label="Technologies used">
+            <li class="project-tag">RoBERTa</li>
+            <li class="project-tag">DistilBERT</li>
+            <li class="project-tag">HuggingFace</li>
+            <li class="project-tag">PyTorch</li>
+          </ul>
+        </article>
+
+        <article class="project-row">
+          <div class="project-head">
+            <h3>120 Years of Olympics Analysis</h3>
+            <p class="date">Aug 2024 – Sep 2024</p>
+          </div>
+          <ul class="project-points">
+            <li>Used R packages including ggplot2, lm, tidyverse, dplyr, and sf to explore historical Olympic medal trends.</li>
+            <li>Analyzed GDP and population correlations with medal counts and highlighted socio-economic and wartime effects.</li>
+            <li>Generated geospatial maps for 200+ nations and sport-level comparisons to surface country training patterns.</li>
+          </ul>
+          <ul class="project-tags" aria-label="Technologies used">
+            <li class="project-tag">R</li>
+            <li class="project-tag">ggplot2</li>
+            <li class="project-tag">tidyverse</li>
+            <li class="project-tag">geospatial</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="contact" class="section container reveal">
+      <div class="contact-card">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Let us build something useful with data.</h2>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:kapilaparab@protonmail.com">kapilaparab@protonmail.com</a>
+          <a href="tel:+15419449997">+1 541-944-9997</a>
+          <a href="https://www.linkedin.com/in/kapilparab/" target="_blank" rel="noreferrer">linkedin.com/in/kapilparab</a>
+          <a href="https://github.com/kapilparab" target="_blank" rel="noreferrer">github.com/kapilparab</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Kapil Parab</p>
+    <p>&copy; <span id="year"></span> All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
